@@ -5,7 +5,7 @@
   ## Architecture  pattern mvc 
    Bootstrap package loading memory  database configured using properties file . 
 
-### ### Environments
+### Environments
 IntelliJ IDEA
 JDK1.8
 H2 in memory database
